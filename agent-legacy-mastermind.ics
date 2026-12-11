@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:agent-legacy-mastermind-weekly-20261214@johnkitchens.coach
-DTSTAMP:20261211T020000Z
+DTSTAMP:20261211T183000Z
 DTSTART;TZID=America/New_York:20261214T110000
 DTEND;TZID=America/New_York:20261214T120000
 RRULE:FREQ=WEEKLY;BYDAY=MO
@@ -33,13 +33,14 @@ SUMMARY:Agent Legacy Mastermind
 LOCATION:https://us06web.zoom.us/j/86229426786
 URL:https://us06web.zoom.us/j/86229426786
 DESCRIPTION:Weekly Agent Legacy Mastermind, hosted live by John Kitchens (J
- KC). Bring what you're stuck on and get real strategy from the room.\n\nJo
- in on Zoom: https://us06web.zoom.us/j/86229426786\nMeeting ID: 862 2942 67
- 86\n\nAlways find the link: https://jkc-john-kitchens.github.io/agent-lega
- cy-mastermind/
+ KC). Bring what you're stuck on and get real strategy from the room.\n\nDo
+ ors open at 10:55 AM ET, and we'll let you in from the waiting room.\nJoin
+  on Zoom: https://us06web.zoom.us/j/86229426786\nMeeting ID: 862 2942 6786
+ \n\nAlways find the link: https://jkc-john-kitchens.github.io/agent-legacy
+ -mastermind/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-SEQUENCE:0
+SEQUENCE:1
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Agent Legacy Mastermind starts in 15 minutes
